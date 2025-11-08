@@ -19,3 +19,6 @@
 - Can repeat the process multiple times
 
 ## Protocol Description
+This project implements a custom, stateful, ASCII-code-based protocol for command/response interactions between the client and server. The design is inspired by the HTTP request/response format, separating the meaning (status code) of a response from its content (value or message).
+
+All communication consists of single-line strings terminated by a newline character (\n), making it easy to parse using `BufferedReader.readLine()`
